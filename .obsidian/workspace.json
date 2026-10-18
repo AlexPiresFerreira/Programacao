@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python/18. Tratamento de arquivo.md",
+                "file": "Markdown/1. Geral.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "18. Tratamento de arquivo"
+              "title": "1. Geral"
             }
           }
         ],
@@ -240,6 +240,7 @@
   "active": "6c3ffdcc11b4f1f8",
   "lastOpenFiles": [
     "exercicio.md",
+    "Python/18. Tratamento de arquivo.md",
     "1. Inbox/Inbox.md",
     "Python/11. Funções.md",
     "Python/0. Geral.md",
@@ -271,7 +272,6 @@
     "Oracle",
     "Python/attachments/Pasted image 20260813204341.png",
     "Python/attachments",
-    "Python/3. Funções úteis.md",
     "1. Inbox",
     "Logica",
     "Git",
