@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Markdown/1. Geral.md",
+                "file": "Markdown/2. Obsidian.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Geral"
+              "title": "2. Obsidian"
             }
           }
         ],
@@ -239,6 +239,8 @@
   },
   "active": "6c3ffdcc11b4f1f8",
   "lastOpenFiles": [
+    "Markdown/1. Geral.md",
+    "Markdown/2. Obsidian.md",
     "exercicio.md",
     "Python/18. Tratamento de arquivo.md",
     "1. Inbox/Inbox.md",
@@ -264,8 +266,6 @@
     "Python/5. Conversão de tipos.md",
     "Python/4. Variáveis e constantes.md",
     "Python/19 Match.md",
-    "Python/1. Bibliotecas/1.0. Geral.md",
-    "Oracle/Aula 1.md",
     "Oracle/attachments/Pasted image 20260815112811.png",
     "Oracle/attachments/Pasted image 20260815083341.png",
     "Oracle/attachments",
